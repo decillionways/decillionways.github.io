@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instructions for use: Decillionways Dicom Viewer</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fafafa; --fg: #18181b; --muted: #52525b; --card: #fff; --line: #e4e4e7; --warn: #b91c1c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #09090b; --fg: #fafafa; --muted: #a1a1aa; --card: #18181b; --line: #27272a; --warn: #f87171; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+  nav { display: flex; gap: 1.25rem; flex-wrap: wrap; margin-bottom: 2rem; font-size: .95rem; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .25rem 0; }
+  p { margin: .5rem 0; }
+  a { color: inherit; }
+  .warn { color: var(--warn); font-weight: 700; letter-spacing: .02em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  .logo { width: 96px; height: 96px; border-radius: 20px; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Decillionways Dicom Viewer</a><a href="instructions.html">Instructions for use</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="../">All apps</a></nav>
+<h1>Instructions for use: setting up and using the app safely</h1>
+<ul>
+<li><strong>Version:</strong> Draft 0.2, 2026-12-13 (product version 0.10.0 and later)
+</li>
+<li><strong>Product:</strong> Decillionways Dicom Viewer, for Android phones and tablets and for Windows PCs. The iOS version is not available yet.
+</li>
+<li><strong>Where to read these instructions:</strong> in the app, under Help → Instructions for use (Windows), in About, and on the sign-in screen; and on the website, https://decillionways.github.io/dicom-viewer/instructions.html.
+</li>
+<li><strong>Manufacturer:</strong> Decillionways. Contact: <a href="mailto:decillionways@gmail.com">decillionways@gmail.com</a>. Postal address: to be added.
+</li></ul>
+<h2>1. Intended use</h2>
+<ul>
+<li><strong>What the app is for:</strong> viewing DICOM images and ECGs for <strong>reference and review</strong> by healthcare professionals, for example:
+<ul>
+<li>looking at a study again away from the workstation;
+</li>
+<li>discussing it with colleagues or the patient;
+</li>
+<li>teaching.
+</li></ul>
+</li>
+<li><strong>Not for primary diagnosis.</strong> Every image and ECG carries this as a watermark, which cannot be turned off.
+</li>
+<li><strong>Who may use it:</strong> physicians, radiographers, cardiology technicians and other healthcare professionals who know how to read the images they open. It is not for patients or lay users to interpret images.
+</li>
+<li><strong>The full statement:</strong> see intended use.
+</li></ul>
+<h2>2. Before you start: the device</h2>
+<p>The app keeps imported studies on the device, encrypted. Whether they stay private also depends on how the device is set up.</p>
+<h3>2.1 Windows PC</h3>
+<ul>
+<li><strong>Use a Windows account of your own.</strong>
+<ul>
+<li><strong>Why:</strong> the keys that protect the app's store are kept for the Windows user, so anyone signed in to the same Windows account can reach them. Programs running under that account can too.
+</li>
+<li><strong>So:</strong> do not use the app under a Windows account that other people also sign in to, such as one shared on a ward or in an office.
+</li></ul>
+</li>
+<li><strong>Turn on drive encryption</strong> for the drive that holds your Windows profile:
+<ul>
+<li><strong>BitLocker</strong> on Windows Pro, Enterprise and Education;
+</li>
+<li><strong>Device encryption</strong> on Windows Home, where the PC supports it (Settings → Privacy &amp; security → Device encryption).
+</li></ul>
+<p><strong>Why:</strong> a lost or stolen PC, or a disk taken out of it, then shows nothing readable.</p>
+</li>
+<li><strong>Lock the screen when you step away</strong> (Windows key + L), and let Windows lock it after a few minutes without use. The app also signs you out after 15 minutes without use.
+</li>
+<li><strong>Keep your profile on this PC:</strong>
+<ul>
+<li><strong>Where the store is:</strong> in your local Windows profile, which is never roamed to other PCs.
+</li>
+<li><strong>So:</strong> do not copy the profile to other PCs, to shared folders or to unencrypted backups.
+</li></ul>
+</li>
+<li><strong>Keep Windows up to date and run its virus protection.</strong> Do not install programs you do not trust on a PC where you use the app: they run with your rights.
+</li>
+<li><strong>Hardware key:</strong> the PC's TPM 2.0 chip protects the store's keys where the PC has one. About shows where the key is kept: TPM or software.
+</li></ul>
+<h3>2.2 Android phone or tablet</h3>
+<ul>
+<li><strong>Set a screen lock:</strong> PIN, pattern, password, fingerprint or face. Without one, anyone holding the unlocked device can open the app's sign-in screen.
+</li>
+<li><strong>Keep Android up to date.</strong>
+</li>
+<li><strong>Use only a phone or tablet that has not been rooted,</strong> and install the app only from the source your organisation gives you. On a rooted device the sign-in screen warns you, and each start of the app is recorded in the audit trail for the administrator.
+</li>
+<li><strong>Backups:</strong> the app's store is left out of Android backups and device transfers. A new device starts without the studies. Import them again from their source.
+</li></ul>
+<h2>3. Your account</h2>
+<ul>
+<li><strong>Sign in with your own account.</strong>
+<ul>
+<li><strong>Never share your password</strong>, and never use someone else's account. Exports, prints and deletions are recorded under the account that made them.
+</li>
+<li><strong>Who creates accounts:</strong> your administrator. The app has no built-in or default accounts.
+</li>
+<li><strong>Passwords</strong> expire after 30 days. After wrong passwords the account waits longer before each next try.
+</li></ul>
+</li>
+<li><strong>Quick unlock</strong> (a PIN, fingerprint or face, set up under Tools → Quick unlock or in the account menu) is for your own device only.
+</li>
+<li><strong>Sign out</strong> when you hand the device to someone else. The app does so by itself after 15 minutes without use.
+</li></ul>
+<h2>4. The display</h2>
+<ul>
+<li><strong>Run the display check before first use, and whenever the app reminds you</strong> (every 30 days, and after a failed check). Open it from the monitor button on the home screen (on Windows: Tools → Display check). Check it in the light you read images in.
+</li>
+<li><strong>Do not rely on a display that fails the check.</strong>
+<ul>
+<li><strong>Before reading,</strong> turn off night-light and blue-light filters and battery-saving dimming.
+</li>
+<li><strong>On a phone or tablet,</strong> raise the brightness and avoid glare.
+</li></ul>
+</li>
+<li><strong>No calibration:</strong> the app does not calibrate displays (no DICOM GSDF) and is not for mammography or other uses that need diagnostic displays.
+</li></ul>
+<h2>5. Reading images: what to keep in mind</h2>
+<ul>
+<li><strong>Check findings on the original images.</strong> Images the app makes are derived, and each is labelled as such:
+<ul>
+<li>MPR, MIP, MinIP and average slabs;
+</li>
+<li>oblique, curved, panoramic and 3D views;
+</li>
+<li>subtracted images and masks;
+</li>
+<li>fused images.
+</li></ul>
+<p>On wide screens, subtraction shows its frames, its mask (labelled &quot;MASK&quot;) and the subtracted frames side by side, and fusion its two series beside the fused image.</p>
+</li>
+<li><strong>&quot;LOSSY&quot; in the overlay</strong> means the image was compressed with loss before it reached the app. Fine detail may be missing or changed.
+</li>
+<li><strong>Measurements:</strong>
+<ul>
+<li>lengths and areas are in mm only when the image gives its pixel spacing; otherwise they are in pixels (px);
+</li>
+<li>a calibration you set applies only to the image you set it on.
+</li></ul>
+</li>
+<li><strong>Clinical tools:</strong> calcium score, vessel analysis, ventricular volumes and ADC, perfusion and dual-energy maps are reference tools. Check their results against the images, and do not use them for diagnosis.
+</li>
+<li><strong>Linked viewports</strong> scroll together only within one Frame of Reference, or the same series, unless you link them by hand. A link made by hand is marked.
+</li>
+<li><strong>Several viewports:</strong> the active viewport is framed. The tools, menus and exports act on it.
+</li></ul>
+<h2>6. Exports and printouts</h2>
+<ul>
+<li><strong>De-identification</strong> is on by default for DICOM exports and study lists. Switch it off only when the recipient may see the patient's identity.
+</li>
+<li><strong>Text in the pixels:</strong> de-identification cannot remove text burned into the pixels, such as names on ultrasound or scanned images. Look at the images before you send them.
+</li>
+<li><strong>Exported files and printouts are not encrypted.</strong> Save them only where they are protected, delete them when they are no longer needed, and do not leave printouts out.
+</li></ul>
+<h2>7. Problems and incidents</h2>
+<ul>
+<li><strong>If an image looks wrong</strong>, such as an unexpected orientation, a missing slice, a wrong patient or a wrong measurement: stop using the app for that study and use the original images on a diagnostic workstation.
+</li>
+<li><strong>Report it</strong> to <a href="mailto:decillionways@gmail.com">decillionways@gmail.com</a> with the app version (About), the device and what you saw. Do not send patient data by email.
+</li></ul>
+<footer>© 2026 Decillionways. All rights reserved. Contact: <a href="mailto:decillionways@gmail.com">decillionways@gmail.com</a>.</footer>
+</main>
+</body>
+</html>

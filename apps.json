@@ -3,5 +3,10 @@
     "slug": "mediahandler",
     "name": "Andromeda Media Handler",
     "description": "Edit videos, photos, designs and audio on your device. Works offline."
+  },
+  {
+    "slug": "dicom-viewer",
+    "name": "Decillionways Dicom Viewer",
+    "description": "View DICOM medical images on Android and Windows, for reference and review. Not for diagnostic use."
   }
 ]
